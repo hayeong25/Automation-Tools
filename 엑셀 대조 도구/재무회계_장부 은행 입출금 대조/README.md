@@ -1,29 +1,43 @@
 # 장부 은행 대조
 
-## 도구 소개
+계좌와 통화별로 장부 거래와 은행 입출금을 대조해 금액과 거래일의 차이와 미결 거래를 확인합니다.
 
-계좌와 통화별로 장부 거래와 은행 입출금을 대조해 금액·거래일 차이와 미결 거래를 확인합니다.
+## 필요한 파일
 
-## 입력 파일
+장부 은행 대조.exe 사용 시, `장부 거래`, `은행 입출금` Excel 파일(`.xlsx`)이 필요합니다.
+각 파일의 첫 시트 1행에 아래 표의 필수 열 이름을 입력합니다.
 
-역할별로 서로 다른 Excel 파일(`.xlsx`)을 선택하고, 각 파일의 첫 시트 1행에 아래 필수 열 이름을 넣습니다.
+### 장부 거래.xlsx
 
 | 파일 | 필수 열 |
 | --- | --- |
-| 장부 거래 | `ledger_id`, `account_id`, `currency`, `date`, `amount`, `reference` |
-| 은행 입출금 | `bank_id`, `account_id`, `currency`, `date`, `amount`, `reference` |
+| 장부 거래 | `ledger_transaction_id`, `bank_account_id`, `currency_code`, `transaction_date`, `transaction_amount`, `transaction_reference` |
+
+**샘플 엑셀 화면**
+
+![장부 거래 샘플 엑셀 화면](./sample-screenshots/bank-ledger.png)
+
+### 은행 입출금.xlsx
+
+| 파일 | 필수 열 |
+| --- | --- |
+| 은행 입출금 | `bank_transaction_id`, `bank_account_id`, `currency_code`, `transaction_date`, `transaction_amount`, `transaction_reference` |
+
+**샘플 엑셀 화면**
+
+![은행 입출금 샘플 엑셀 화면](./sample-screenshots/bank-statement.png)
 
 ### 열 설명
 
 | 열 | 입력 데이터 |
 | --- | --- |
-| `ledger_id` | 장부 거래 한 건의 고유 ID |
-| `bank_id` | 은행 입출금 한 건의 고유 ID |
-| `account_id` | 두 파일에서 같은 계좌에 사용하는 공통 ID |
-| `currency` | 거래 통화 코드(`KRW`, `USD` 등) |
-| `date` | 장부 거래일 또는 은행 입출금일 |
-| `amount` | 거래 금액(입금은 양수, 출금은 음수) |
-| `reference` | 같은 거래의 공통 참조값(예: 지급 번호, 없으면 공란) |
+| `ledger_transaction_id` | 장부 거래 ID |
+| `bank_transaction_id` | 은행 입출금 거래 ID |
+| `bank_account_id` | 두 파일에 동일하게 사용하는 은행 계좌 ID |
+| `currency_code` | 거래 통화 코드(`KRW`, `USD` 등) |
+| `transaction_date` | 장부 거래일 또는 은행 입출금일 |
+| `transaction_amount` | 거래 금액(입금은 양수, 출금은 음수) |
+| `transaction_reference` | 같은 거래의 공통 참조값(예: 지급 번호, 없으면 공란) |
 
 입금은 양수, 출금은 음수로 입력합니다.
 앱의 **허용 일수**는 0~365일이며 기본값은 0일입니다.
@@ -31,4 +45,12 @@
 
 ## 실행 화면
 
+2개 파일을 각각 업로드하고 **대조 실행**을 누릅니다.
+
+대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
+
 ![장부 은행 대조 EXE 시작 화면](./screenshot.png)
+
+**대조가 끝난 후의 저장 창 팝업**
+
+![장부 은행 대조 결과 저장 창](./save-dialog.png)
