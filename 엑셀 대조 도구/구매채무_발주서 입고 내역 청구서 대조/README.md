@@ -1,37 +1,67 @@
 # 구매채무 대조
 
-## 도구 소개
+발주 건의 품목별로 발주, 입고, 청구 수량과 단가를 대조하고 청구서의 세전 순액을 검증합니다.
 
-발주 건의 품목별 발주·입고·청구 수량과 단가를 대조하고 청구 세전 순액을 검증합니다.
+## 필요한 파일
 
-## 입력 파일
+구매채무 대조.exe 사용 시, `발주서`, `입고 내역`, `청구서` Excel 파일(`.xlsx`)이 필요합니다.
 
-역할별로 서로 다른 Excel 파일(`.xlsx`)을 선택하고, 각 파일의 첫 시트 1행에 아래 필수 열 이름을 넣습니다.
+### 발주서.xlsx
 
 | 파일 | 필수 열 |
 | --- | --- |
-| 발주서 | `vendor_id`, `po_id`, `line_id`, `sku`, `uom`, `currency`, `ordered_qty`, `unit_price` |
-| 입고 내역 | `receipt_line_id`, `vendor_id`, `po_id`, `line_id`, `sku`, `uom`, `received_qty` |
-| 청구서 | `invoice_line_id`, `vendor_id`, `po_id`, `line_id`, `sku`, `uom`, `currency`, `billed_qty`, `unit_price`, `net_amount` |
+| 발주서 | `supplier_id`, `purchase_order_id`, `purchase_order_line_id`, `item_code`, `unit_of_measure`, `currency_code`, `ordered_quantity`, `unit_price` |
+
+**샘플 엑셀 화면**
+
+![발주서 샘플 엑셀 화면](./sample-screenshots/purchase-orders.png)
+
+### 입고 내역.xlsx
+
+| 파일 | 필수 열 |
+| --- | --- |
+| 입고 내역 | `goods_receipt_line_id`, `supplier_id`, `purchase_order_id`, `purchase_order_line_id`, `item_code`, `unit_of_measure`, `received_quantity` |
+
+**샘플 엑셀 화면**
+
+![입고 내역 샘플 엑셀 화면](./sample-screenshots/purchase-receipts.png)
+
+### 청구서.xlsx
+
+| 파일 | 필수 열 |
+| --- | --- |
+| 청구서 | `invoice_line_id`, `supplier_id`, `purchase_order_id`, `purchase_order_line_id`, `item_code`, `unit_of_measure`, `currency_code`, `invoiced_quantity`, `unit_price`, `net_amount` |
+
+**샘플 엑셀 화면**
+
+![청구서 샘플 엑셀 화면](./sample-screenshots/purchase-invoices.png)
 
 ### 열 설명
 
 | 열 | 입력 데이터 |
 | --- | --- |
-| `vendor_id` | 공급사 식별자 |
-| `po_id` | 발주서 식별자 |
-| `line_id` | 발주서 내 품목 행 식별자 |
-| `sku` | 품목 코드 |
-| `uom` | 수량 단위 코드 |
-| `currency` | 발주 또는 청구 금액의 통화 코드 |
-| `receipt_line_id` | 입고 기록 행의 고유 식별자 |
-| `invoice_line_id` | 청구서 행의 고유 식별자 |
-| `ordered_qty` | 발주서에 기재된 발주 수량 |
-| `received_qty` | 입고 기록에 기재된 입고 수량 |
-| `billed_qty` | 청구서에 기재된 청구 수량 |
+| `supplier_id` | 공급자 ID |
+| `purchase_order_id` | 발주서 ID |
+| `purchase_order_line_id` | 발주서 내 품목 행 ID |
+| `item_code` | 품목 코드 |
+| `unit_of_measure` | 수량 단위 코드 |
+| `currency_code` | 발주 또는 청구 금액의 통화 코드 |
+| `goods_receipt_line_id` | 입고 내역 행 ID |
+| `invoice_line_id` | 청구서 행 ID |
+| `ordered_quantity` | 발주서에 기재된 발주 수량 |
+| `received_quantity` | 입고 기록에 기재된 입고 수량 |
+| `invoiced_quantity` | 청구서에 기재된 청구 수량 |
 | `unit_price` | 발주서 또는 청구서에 기재된 단위당 금액 |
 | `net_amount` | 청구서 행에 기재된 세전 순액 |
 
 ## 실행 화면
 
+3개 파일을 각각 업로드 하고 **대조 실행**을 누릅니다.
+
+대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
+
 ![구매채무 대조 EXE 시작 화면](./screenshot.png)
+
+**대조가 끝난 후의 저장 창 팝업**
+
+![구매채무 대조 결과 저장 창](./save-dialog.png)
