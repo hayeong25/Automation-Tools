@@ -15,7 +15,7 @@
 
 **샘플 엑셀 화면**
 
-![주문 내역 샘플 엑셀 화면](./sample-screenshots/ecommerce-orders.png)
+![주문 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/38e85321-79b2-43dc-8792-bb1633d2ab33)
 
 ### 결제 내역.xlsx
 
@@ -25,7 +25,7 @@
 
 **샘플 엑셀 화면**
 
-![결제 내역 샘플 엑셀 화면](./sample-screenshots/ecommerce-payments.png)
+![결제 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/c9024842-b0cc-4b0a-aaa3-c949f14f4080)
 
 ### 정산 내역.xlsx
 
@@ -35,7 +35,7 @@
 
 **샘플 엑셀 화면**
 
-![정산 내역 샘플 엑셀 화면](./sample-screenshots/ecommerce-settlements.png)
+![정산 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/7afc780e-746c-4dbc-9d9f-f6979846ac03)
 
 ### 입금 내역.xlsx
 
@@ -45,7 +45,7 @@
 
 **샘플 엑셀 화면**
 
-![입금 내역 샘플 엑셀 화면](./sample-screenshots/ecommerce-deposits.png)
+![입금 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/c5d0bd58-147a-469b-ba54-acf8c67b41d6)
 
 ### 열 설명
 
@@ -68,8 +68,12 @@
 
 대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
 
-![주문 정산 대조 EXE 시작 화면](./screenshot.png)
+![주문 정산 대조 EXE 시작 화면](https://github.com/user-attachments/assets/7edabbdd-c84c-47f9-817f-373fb2176dbf)
 
 **대조가 끝난 후의 저장 창 팝업**
 
-![주문 정산 대조 결과 저장 창](./save-dialog.png)
+![주문 정산 대조 결과 저장 창](https://github.com/user-attachments/assets/b9e3be27-c2a5-4287-9ef3-e2a529583dc1)
+
+**결과 XLSX**
+
+![주문 정산 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/a644331a-c3ff-4bd3-85f6-05e2e8835476)

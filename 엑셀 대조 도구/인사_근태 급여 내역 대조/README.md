@@ -15,7 +15,7 @@
 
 **샘플 엑셀 화면**
 
-![근태 내역 샘플 엑셀 화면](./sample-screenshots/payroll-attendance.png)
+![근태 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/ea3b86ca-e178-477c-a123-55a2b4951420)
 
 ### 급여 내역.xlsx
 
@@ -25,7 +25,7 @@
 
 **샘플 엑셀 화면**
 
-![급여 내역 샘플 엑셀 화면](./sample-screenshots/payroll-register.png)
+![급여 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/cfa91d7e-4476-47d2-bf29-1c9a3937762d)
 
 ### 열 설명
 
@@ -49,8 +49,12 @@
 
 대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
 
-![근태 급여 대조 EXE 시작 화면](./screenshot.png)
+![근태 급여 대조 EXE 시작 화면](https://github.com/user-attachments/assets/13248ecc-4386-4bbd-ade4-96dcbb59e584)
 
 **대조가 끝난 후의 저장 창 팝업**
 
-![근태 급여 대조 결과 저장 창](./save-dialog.png)
+![근태 급여 대조 결과 저장 창](https://github.com/user-attachments/assets/d978f01d-20fc-4902-854e-ee7af0314e23)
+
+**결과 XLSX**
+
+![근태 급여 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/a62b8295-5d1b-4429-bda2-3b71ea42fe72)

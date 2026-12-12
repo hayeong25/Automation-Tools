@@ -15,7 +15,7 @@
 
 **샘플 엑셀 화면**
 
-![시스템 재고 샘플 엑셀 화면](./sample-screenshots/inventory-system.png)
+![시스템 재고 샘플 엑셀 화면](https://github.com/user-attachments/assets/57779ac6-65d7-47ef-86d1-339d6debac06)
 
 ### 실사 수량.xlsx
 
@@ -25,7 +25,7 @@
 
 **샘플 엑셀 화면**
 
-![실사 수량 샘플 엑셀 화면](./sample-screenshots/inventory-counts.png)
+![실사 수량 샘플 엑셀 화면](https://github.com/user-attachments/assets/0c65f696-b062-41ec-abef-4721ca78a122)
 
 ### 열 설명
 
@@ -49,8 +49,12 @@
 
 대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
 
-![재고 실사 대조 EXE 시작 화면](./screenshot.png)
+![재고 실사 대조 EXE 시작 화면](https://github.com/user-attachments/assets/5f428588-52e9-48f4-bff4-c0b7d81a411a)
 
 **대조가 끝난 후의 저장 창 팝업**
 
-![재고 실사 대조 결과 저장 창](./save-dialog.png)
+![재고 실사 대조 결과 저장 창](https://github.com/user-attachments/assets/b10ce502-7633-4b97-9afb-712d39bacaf9)
+
+**결과 XLSX**
+
+![재고 실사 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/d7a153ce-f1d7-41de-8f48-684352e1972d)

@@ -15,7 +15,7 @@
 
 **샘플 엑셀 화면**
 
-![장부 거래 샘플 엑셀 화면](./sample-screenshots/bank-ledger.png)
+![장부 거래 샘플 엑셀 화면](https://github.com/user-attachments/assets/e6e019cf-7e35-4251-ae56-cd099ae2a247)
 
 ### 은행 입출금.xlsx
 
@@ -25,7 +25,7 @@
 
 **샘플 엑셀 화면**
 
-![은행 입출금 샘플 엑셀 화면](./sample-screenshots/bank-statement.png)
+![은행 입출금 샘플 엑셀 화면](https://github.com/user-attachments/assets/70b7ded6-af40-4632-9df6-63078743250a)
 
 ### 열 설명
 
@@ -49,8 +49,12 @@
 
 대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
 
-![장부 은행 대조 EXE 시작 화면](./screenshot.png)
+![장부 은행 대조 EXE 시작 화면](https://github.com/user-attachments/assets/78f32eb8-76da-40f9-a992-70118a06cc8a)
 
 **대조가 끝난 후의 저장 창 팝업**
 
-![장부 은행 대조 결과 저장 창](./save-dialog.png)
+![장부 은행 대조 결과 저장 창](https://github.com/user-attachments/assets/33bf636e-a994-4bcd-aec3-8d05583f7b70)
+
+**결과 XLSX**
+
+![장부 은행 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/25533f3d-2e39-4d50-a65b-f4863ad45862)

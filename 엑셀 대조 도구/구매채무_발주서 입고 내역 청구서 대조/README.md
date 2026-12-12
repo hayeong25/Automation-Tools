@@ -14,7 +14,7 @@
 
 **샘플 엑셀 화면**
 
-![발주서 샘플 엑셀 화면](./sample-screenshots/purchase-orders.png)
+![발주서 샘플 엑셀 화면](https://github.com/user-attachments/assets/473d4b06-d5f6-4ffd-b7f4-f2fc01bedbda)
 
 ### 입고 내역.xlsx
 
@@ -24,7 +24,7 @@
 
 **샘플 엑셀 화면**
 
-![입고 내역 샘플 엑셀 화면](./sample-screenshots/purchase-receipts.png)
+![입고 내역 샘플 엑셀 화면](https://github.com/user-attachments/assets/045acb4e-42dc-4c35-bcf8-8ba62ca79c82)
 
 ### 청구서.xlsx
 
@@ -34,7 +34,7 @@
 
 **샘플 엑셀 화면**
 
-![청구서 샘플 엑셀 화면](./sample-screenshots/purchase-invoices.png)
+![청구서 샘플 엑셀 화면](https://github.com/user-attachments/assets/55a0ca38-92de-484d-8f0b-0a6bc1b9cff5)
 
 ### 열 설명
 
@@ -60,8 +60,12 @@
 
 대조가 끝나면 저장 창에서 결과 XLSX의 이름과 위치를 선택합니다.
 
-![구매채무 대조 EXE 시작 화면](./screenshot.png)
+![구매채무 대조 EXE 시작 화면](https://github.com/user-attachments/assets/1a2d7575-bcf1-4b93-bbc8-bfb9d32f7d59)
 
 **대조가 끝난 후의 저장 창 팝업**
 
-![구매채무 대조 결과 저장 창](./save-dialog.png)
+![구매채무 대조 결과 저장 창](https://github.com/user-attachments/assets/d06d6649-8296-4b97-84a1-e2b6d7ce4929)
+
+**결과 XLSX**
+
+![구매채무 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/c3baca72-5b0b-431f-8601-b177f660111f)
