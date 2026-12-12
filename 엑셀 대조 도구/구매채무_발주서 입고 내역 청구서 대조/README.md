@@ -68,4 +68,4 @@
 
 **결과 XLSX**
 
-![구매채무 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/c3baca72-5b0b-431f-8601-b177f660111f)
+![구매채무 대조 결과 XLSX 대조 결과 시트](https://github.com/user-attachments/assets/9362658e-8b62-4078-b6bc-dba86d54b310)
