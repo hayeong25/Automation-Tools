@@ -57,4 +57,4 @@
 
 **결과 XLSX**
 
-![재고 실사 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/d7a153ce-f1d7-41de-8f48-684352e1972d)
+![재고 실사 대조 결과 XLSX 대조 결과 시트](https://github.com/user-attachments/assets/356d9805-b047-4de0-aa3a-56985c3c05b2)
