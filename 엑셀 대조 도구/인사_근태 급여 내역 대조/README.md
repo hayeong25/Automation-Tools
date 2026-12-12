@@ -57,4 +57,4 @@
 
 **결과 XLSX**
 
-![근태 급여 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/a62b8295-5d1b-4429-bda2-3b71ea42fe72)
+![근태 급여 대조 결과 XLSX 대조 결과 시트](https://github.com/user-attachments/assets/d29407bc-50a9-4294-a0ee-ca7e0ee7ef7e)
