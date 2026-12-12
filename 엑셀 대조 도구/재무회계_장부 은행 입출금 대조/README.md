@@ -57,4 +57,4 @@
 
 **결과 XLSX**
 
-![장부 은행 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/25533f3d-2e39-4d50-a65b-f4863ad45862)
+![장부 은행 대조 결과 XLSX 대조 결과 시트](https://github.com/user-attachments/assets/cdf68eb0-1b82-475a-8aa0-e6a8d4c3a238)
