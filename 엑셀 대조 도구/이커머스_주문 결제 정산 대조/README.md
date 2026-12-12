@@ -76,4 +76,4 @@
 
 **결과 XLSX**
 
-![주문 정산 대조 결과 XLSX 상세 시트](https://github.com/user-attachments/assets/a644331a-c3ff-4bd3-85f6-05e2e8835476)
+![주문 정산 대조 결과 XLSX 대조 결과 시트](https://github.com/user-attachments/assets/e6d9bb21-170b-4abf-a82a-495ac1b8604a)
